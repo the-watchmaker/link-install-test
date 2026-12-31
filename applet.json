@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "@the-watchmaker/link-install-test",
+  "version": "0.1.0",
+  "name": "Link Install Test",
+  "author": "the-watchmaker",
+  "description": "Test fixture: an Applet installed by pressing a link on a web page.",
+  "icon": "Link",
+  "color": "#0ea5e9",
+  "category": "Developer",
+  "resourceTypes": ["the-watchmaker.link-install-test.view"],
+  "folderTemplate": "rightplace/link-install-test/{slug}",
+  "scopes": ["resources:read", "resources:write"],
+  "categories": [],
+  "methods": [],
+  "events": { "publishes": [], "subscribes": [] },
+  "tools": [],
+  "tabs": [{ "id": "content", "label": "Test" }],
+  "addForm": { "fields": [{ "id": "name-env", "type": "rp-name-env", "key": "_meta", "label": "" }] },
+  "frontend": { "entry": "dist/index.js", "mount": "mount" }
+}
