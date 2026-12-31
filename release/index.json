@@ -1,0 +1,20 @@
+{
+  "appletId": "@the-watchmaker/link-install-test",
+  "current": "0.1.0",
+  "packageId": "the-watchmaker.link-install-test",
+  "schema": 1,
+  "versions": {
+    "0.1.0": {
+      "commit": "843c6fbba25ae0ae39961a4f91360bddc23e3497",
+      "file": "0.1.0/the-watchmaker.link-install-test-0.1.0.rpbundle.zip",
+      "kit": {
+        "digest": "06b04afcd154408dc06575567af0e72a1c8b1a4f35953128b42c0a3a4b8697d7",
+        "version": "0.1.0"
+      },
+      "minHostVersion": "1.0.0-rc.20",
+      "sha256": "e93418ad1699357fe8391b61b97573df24f9930937f8d44dfa2796fbeb392298",
+      "signed": true,
+      "size": 74890
+    }
+  }
+}
